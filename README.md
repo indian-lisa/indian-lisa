@@ -1,16 +1,15 @@
-## Hi there 👋
+# Indian Lisa – Official Creator Information
 
-<!--
-**indian-lisa/indian-lisa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indian Lisa is a digital content creator also known as Lisa Myra and Indian Myra.
 
-Here are some ideas to get you started:
+Due to impersonation across fake websites, Telegram channels, and scraper pages, this repository exists to provide verified identity information only.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Searches for Indian Lisa videos should always be verified through trusted platforms.
+Any page claiming to be official outside the links below is not authentic.
+
+## Official Profiles
+- Website: https://indianlisa.me/
+- Reddit: https://www.reddit.com/user/LisaAfterDark/
+- Medium: https://medium.com/@theothersideoflisa
+- Linktree: https://linktr.ee/indianlisasocials
+- Google Site: https://sites.google.com/d/16qcPuQa-mkEsQ1GZrnV9iE3VIeHYHnGG/p/1naL_Hv_acfz08N53KjkseErEaUdsQAh5/edit
